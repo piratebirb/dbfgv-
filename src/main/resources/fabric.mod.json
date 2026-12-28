@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "autokit",
+  "version": "${version}",
+  "name": "Auto Kit",
+  "environment": "client",
+  "mixins": ["autokit.mixins.json"],
+  "entrypoints": { "client": ["autokit.AutoKit"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
